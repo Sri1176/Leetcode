@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Sri1176/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2295-replace-elements-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Sri1176/Leetcode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
 | ------- |
@@ -30,8 +31,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Sri1176/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Sri1176/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
