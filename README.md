@@ -44,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/Sri1176/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
