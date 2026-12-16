@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Sri1176/Leetcode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Sri1176/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Sri1176/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -48,4 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/Sri1176/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+## Game Theory
+|  |
+| ------- |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Sri1176/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 <!---LeetCode Topics End-->
