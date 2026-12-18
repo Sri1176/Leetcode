@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Sri1176/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2295-replace-elements-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Sri1176/Leetcode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
+| [3618-split-array-by-prime-indices](https://github.com/Sri1176/Leetcode/tree/master/3618-split-array-by-prime-indices) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Sri1176/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3618-split-array-by-prime-indices](https://github.com/Sri1176/Leetcode/tree/master/3618-split-array-by-prime-indices) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -54,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Sri1176/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
+## Number Theory
+|  |
+| ------- |
+| [3618-split-array-by-prime-indices](https://github.com/Sri1176/Leetcode/tree/master/3618-split-array-by-prime-indices) |
 <!---LeetCode Topics End-->
