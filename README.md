@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Sri1176/Leetcode/tree/master/0319-bulb-switcher) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Sri1176/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3618-split-array-by-prime-indices](https://github.com/Sri1176/Leetcode/tree/master/3618-split-array-by-prime-indices) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -77,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0376-wiggle-subsequence](https://github.com/Sri1176/Leetcode/tree/master/0376-wiggle-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sri1176/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
