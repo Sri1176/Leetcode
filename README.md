@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0376-wiggle-subsequence](https://github.com/Sri1176/Leetcode/tree/master/0376-wiggle-subsequence) |
+| [1124-longest-well-performing-interval](https://github.com/Sri1176/Leetcode/tree/master/1124-longest-well-performing-interval) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Sri1176/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sri1176/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1124-longest-well-performing-interval](https://github.com/Sri1176/Leetcode/tree/master/1124-longest-well-performing-interval) |
 | [2295-replace-elements-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sri1176/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Sri1176/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -86,4 +88,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Sri1176/Leetcode/tree/master/0319-bulb-switcher) |
+## Stack
+|  |
+| ------- |
+| [1124-longest-well-performing-interval](https://github.com/Sri1176/Leetcode/tree/master/1124-longest-well-performing-interval) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1124-longest-well-performing-interval](https://github.com/Sri1176/Leetcode/tree/master/1124-longest-well-performing-interval) |
+## Prefix Sum
+|  |
+| ------- |
+| [1124-longest-well-performing-interval](https://github.com/Sri1176/Leetcode/tree/master/1124-longest-well-performing-interval) |
 <!---LeetCode Topics End-->
