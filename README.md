@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Sri1176/Leetcode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Sri1176/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3842-toggle-light-bulbs](https://github.com/Sri1176/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Sri1176/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Sri1176/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3618-split-array-by-prime-indices](https://github.com/Sri1176/Leetcode/tree/master/3618-split-array-by-prime-indices) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sri1176/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Sri1176/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Sri1176/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sri1176/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sri1176/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Sri1176/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Game Theory
 |  |
 | ------- |
