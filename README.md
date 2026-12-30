@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1124-longest-well-performing-interval](https://github.com/Sri1176/Leetcode/tree/master/1124-longest-well-performing-interval) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Sri1176/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sri1176/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Sri1176/Leetcode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [3618-split-array-by-prime-indices](https://github.com/Sri1176/Leetcode/tree/master/3618-split-array-by-prime-indices) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1124-longest-well-performing-interval](https://github.com/Sri1176/Leetcode/tree/master/1124-longest-well-performing-interval) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sri1176/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Sri1176/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Sri1176/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sri1176/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/Sri1176/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sri1176/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Sri1176/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sri1176/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Sri1176/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Game Theory
